@@ -1,0 +1,6 @@
+# Mini-GPT Requirements
+# Install with: pip install -r requirements.txt
+
+torch>=2.0.0
+numpy>=1.21.0
+tqdm>=4.65.0
